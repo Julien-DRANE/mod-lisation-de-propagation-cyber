@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Propagation d’un message</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Propagation d’un message</h1>
+
+<div class="controls">
+  <div class="control">
+    <label>
+      Probabilité de partage (p) :
+      <span id="pValue">0.30</span>
+    </label>
+    <input type="range" id="p" min="0" max="1" step="0.05" value="0.3">
+  </div>
+
+  <div class="control">
+    <label>
+      Nombre de personnes contactées :
+      <span id="cValue">4</span>
+    </label>
+    <input type="range" id="contacts" min="1" max="10" step="1" value="4">
+  </div>
+</div>
+
+<canvas id="graph" width="700" height="450"></canvas>
+
+<p class="info">
+  Axe horizontal : étapes de propagation – Axe vertical : nombre total de personnes touchées
+</p>
+
+<script src="script.js"></script>
+</body>
+</html>
